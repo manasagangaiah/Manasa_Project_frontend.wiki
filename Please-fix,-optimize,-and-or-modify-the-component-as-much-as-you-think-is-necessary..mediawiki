@@ -78,6 +78,7 @@ export default List;
 
 
 TOOLS
+
 # Node.js - a JavaScript runtime that allows us to run JavaScript on the server side and use packages from the npm registry.
 NPM (Node Package Manager) - a package manager that allows you to download and install packages from the npm registry.
 Create React App - a command-line tool that scaffolds a new React project with a basic file structure and configuration.
@@ -95,8 +96,8 @@ the following command:
 
 # Bundler - To bundle and run the code, I have used can use any of the popular bundlers like webpack,to Create React App (CRA) to bundle and run the code. To install it, run the following command:
                           npm install -g create-react-app
-                    create-react-app my-app
- # to start the server     
+                         create-react-app my-app
+# to start the server     
                             npm start
 
 
